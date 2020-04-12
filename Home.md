@@ -1,21 +1,21 @@
 
 Browser DevTools code snippets
 > Apps, Automation, Performance, debugging and testing code snippets to be run in DevTools
-## :ledger: Browser DevTools code snippets
+## :notebook: Browser DevTools code snippets
 
 ![code snippets image](./code-snippets.png)
 
 [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](./CONTRIBUTING.md)
 
 ## Snippets
-🌟 - New Project
+🌟 - New Snippet
 
-| Name                                                                              | Short Description                                          | Tier       |
+| Name                                                                              | Short Description                                          | Category       |
 | --------------------------------------------------------------------------------- | ---------------------------------------------------------- | ---------- |
-| [Bin2Dec](./Projects/1-Beginner/Bin2Dec-App.md)                                   | Binary-to-Decimal number converter
+| [EasterEgg](./snippets/Funny/easterEgg.md)                                   | find an EasterEgg in Google.com | funny
 
 
-## Plans for the future
+## What is Next?
 
 We are planning to add more and more projects to this repository. For this, we need your help! Find out how to contribute below. 👇
 
@@ -25,15 +25,14 @@ We are also planning to create a website where you can easily browse through all
 
 Any contributions are highly appreciated. :pray: You can contribute in two ways:
 
-1. create an issue and tell us your idea :bulb:. Make sure that you use the **new idea** label in this case;
-2. fork the project and submit a PR with your new idea. Before doing that, please make sure that you read and follow the [Contribution Guide](./CONTRIBUTING.md);
+1. Create an issue with your snippet :hammer_and_wrench:. Make sure that you use the **new js-snippet** label in this case;
+2. Fork the project. Before doing that, please make sure that you read and follow the [Contribution Guide](./CONTRIBUTING.md);
 
 
-### Main Contributors 🙂🙂
+### Main Contributors :bulb:🙂
 
-- **XXX**: [Twitter](https://twitter.com/XXX) - [CodePen](xxx) - [website](https://sites.google.com/view/news-landingpage/index).
-- **XXX**: [Twitter](XXX) - [articles](XXX)
+- **crisanlucid**: [Twitter](https://twitter.com/lucianTopcraft) - [Article](https://www.codementor.io/@crisanlucid/how-i-debugged-my-code-in-javascript-using-snippets-from-chrome-devtools-yum6fatrl) - [website](https://sites.google.com/view/news-landingpage/index).
 
 ## Stars history
 
-[![Stargazers over time](https://starchart.cc/florinpop17/app-ideas.svg)](https://starchart.cc/crisanlucid/devtools-snippets)
+[![Stargazers over time](https://starchart.cc/crisanlucid/devtools-snippets.svg)](https://starchart.cc/crisanlucid/devtools-snippets)
